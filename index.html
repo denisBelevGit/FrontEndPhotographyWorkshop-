@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./style/css/styles.css" />
+  <title>Photography Workshop Registration</title>
+</head>
+<body>
+  <h1>Photography Workshop Registration</h1>
+
+  <main>
+    <div class="form-container">
+      <form class="registration-form">
+        <input type="number" id="attendee-count" placeholder="Number of Seats" min="1" />
+        <input type="text" id="session-slot" placeholder="Preferred Session (e.g., 10:00–12:00)" />
+        <input type="text" id="participant-name" placeholder="Full Name" />
+        <input type="email" id="participant-email" placeholder="Email" />
+        <input type="tel" id="participant-phone" placeholder="Phone Number" />
+      </form>
+      <button id="register-btn">Register</button>
+    </div>
+
+    <!-- Preview -->
+    <div class="preview-container" id="registration-preview" style="display: none;">
+      <ul>
+        <li>
+          <p>Seats: <span id="preview-attendee-count"></span></p>
+          <p>Session: <span id="preview-session-slot"></span></p>
+          <p>Participant: <span id="preview-participant-name"></span></p>
+          <p>Email: <span id="preview-participant-email"></span></p>
+          <p>Phone: <span id="preview-participant-phone"></span></p>
+        </li>
+      </ul>
+        <button id="edit-registration-btn">Edit</button>
+        <button id="confirm-registration-btn">Confirm Registration</button>
+    </div>
+
+    <!-- Confirmation -->
+    <div id="registration-confirmation" style="display: none;">
+      <h2>Registration Confirmed! See you at the workshop.</h2>
+      <button id="add-another-btn">Register Another Participant</button>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
